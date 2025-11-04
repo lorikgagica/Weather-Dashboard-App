@@ -1,6 +1,6 @@
 # 🌤️ Weather Dashboard (Flask + OpenWeatherMap)
 
-A simple web application to check the current weather for any city, styled for easy use and clarity. Enter a city and instantly get the latest temperature, description, humidity, and wind speed — served via Flask and OpenWeatherMap.
+A simple web application to check the current weather for any city, styled for easy use and clarity. Enter a city and instantly get the latest temperature, description, humidity, and wind speed. Served via Flask and OpenWeatherMap.
 
 ---
 
